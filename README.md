@@ -1,558 +1,201 @@
-<!-- ╔══════════════════════════════════════════════════════════════════════╗
-     ║  CYBER//OPS — Security Engineering Workbench                         ║
-     ║  GitHub Profile README                                                ║
-     ║  ─────────────────────────────────────────────────────────────────── ║
-     ║  CUSTOMISATION GUIDE                                                  ║
-     ║  1. Replace every [PLACEHOLDER] with your real information            ║
-     ║  2. Update assets/header.svg — change [YOUR NAME] on line 62          ║
-     ║  3. Replace [YOUR-USERNAME] with your GitHub username                 ║
-     ║  4. Update project cards with real repo links                         ║
-     ║  5. Remove placeholder sections that don't apply yet                  ║
-     ╚══════════════════════════════════════════════════════════════════════╝ -->
-
-<!-- ─────────────────────────────────────────────────
-     HERO HEADER
-     SVG rendered inline — no external service dependency
-     ───────────────────────────────────────────────── -->
-
+<!-- GitHub profile README | Tharun Sivakumar | Updated December 2026 -->
 <div align="center">
-
-<img src="./assets/header.svg" width="900" alt="CYBER//OPS — Security Engineering Workbench — [YOUR NAME]"/>
-
+`THARUN // CYBER OPS` 🛡️
+Tharun Sivakumar
+B.Tech Computer Science & Engineering (Cyber Security) · Third-Year Student  
+Sri Shakthi Institute of Engineering and Technology · Coimbatore, India
+![GitHub](https://img.shields.io/badge/GitHub-seesivakumar717-111318?style=for-the-badge&logo=github&logoColor=white)
+![Cybersecurity](https://img.shields.io/badge/Focus-Cybersecurity-EF4444?style=for-the-badge&labelColor=111318)
+![DevSecOps](https://img.shields.io/badge/Learning-DevSecOps-0EA5E9?style=for-the-badge&labelColor=111318)
+![SOC](https://img.shields.io/badge/Interest-SOC%20%26%20Blue%20Team-22C55E?style=for-the-badge&labelColor=111318)
+`Build securely.`   `Investigate carefully.`   `Keep learning.`
 </div>
-
 ---
-
-<!-- ─────────────────────────────────────────────────
-     INTRODUCTION
-     ───────────────────────────────────────────────── -->
-
-<div align="center">
-
+`> whoami`
+```text
+┌──────────────────────────────────────────────────────────────────────┐
+│ operator@tharun:~$ whoami                                           │
+│ > Tharun Sivakumar                                                  │
+│ > Cyber Security Engineering Student                                │
+│ > Interests: SOC | DevSecOps | Cloud | Secure Development            │
+│ > Current status: Learning, building, testing, improving             │
+└──────────────────────────────────────────────────────────────────────┘
 ```
-┌─────────────────────────────────────────────────────────────────────┐
-│  operator@cyberops:~$  whoami                                        │
-│  > [YOUR NAME] — Cybersecurity Engineering Student                  │
-│  > Focus: Threat Detection · AppSec · Security Tool Development     │
-│  > Status: Actively learning, building, and contributing            │
-└─────────────────────────────────────────────────────────────────────┘
-```
-
-</div>
-
-I am a cybersecurity engineering student with hands-on experience building **security tools**, working through **adversarial labs**, and developing **detection-focused applications**. My work sits at the intersection of software engineering and practical security — I write code that either defends systems or understands how they fail.
-
-My current focus areas are **application security**, **threat detection pipelines**, **penetration testing methodology**, and **security-oriented software development**. I believe the best security engineers also write solid code — so I treat both skills with equal discipline.
-
-> *"Security is not a product, but a process."* — Bruce Schneier
-
+I'm a third-year CSE (Cyber Security) student who likes understanding both how attacks happen and how to defend systems. I learn by building hands-on projects, testing tools in my own lab environments, and turning security concepts into practical applications.
+My experience includes an OCR-based phishing detection portal, Cowrie honeypot experiments, Jenkins/Docker CI/CD labs, networking practice, and Java problem-solving. I'm exploring career paths in DevSecOps, Cloud Engineering, DevOps, and SOC analysis.
+> My approach: learn the fundamentals, build something real, investigate what breaks, and improve it.
 ---
-
-<!-- ─────────────────────────────────────────────────
-     QUICK STATS BAR
-     ───────────────────────────────────────────────── -->
-
-<div align="center">
-
-| 🎯 Domain | 🔧 Primary Stack | 🏆 Platforms | 📍 Location |
-|:---:|:---:|:---:|:---:|
-| Cybersecurity Engineering | Python · Flask · SQL | TryHackMe · HackTheBox | [YOUR CITY, INDIA] |
-
-</div>
-
+`> current_focus.status`
+🔎 Area	🚀 What I'm doing
+Blue Team / SOC	Working through TryHackMe SOC Level 1 topics, investigating logs, and learning alert triage and escalation
+DevSecOps / DevOps	Practicing Git, Docker, Jenkins, Maven, SonarQube, and CI/CD pipelines
+Cloud / Networking	Learning AWS infrastructure, VPCs, subnets, security groups, and networking basics
+Programming	Improving Java logic, DSA, and problem solving; using Python for security-focused projects
+Hands-on Security	Practicing authorized CTF and lab challenges with TryHackMe, picoCTF, and OverTheWire
 ---
-
-<!-- ─────────────────────────────────────────────────
-     FEATURED PROJECTS
-     ───────────────────────────────────────────────── -->
-
-## `> featured_projects.load()`
-
-### 🛡️ Defence Cyber Shield — Real-Time Threat Detection Dashboard
-
-<table>
-<tr>
-<td width="55%">
-
-**Problem:** Security teams need centralized visibility across phishing attempts, anomalous network events, and threat intelligence — most open-source dashboards lack an integrated ML-based detection layer.
-
-**Solution:** A full-stack cybersecurity monitoring platform that combines a Flask-based web application, a machine-learning phishing detection engine, a real-time analytics dashboard, and a persistent threat database.
-
-**Architecture highlights:**
-- `phishing_detector.py` — ML classification engine for URL/email threat scoring
-- `app.py` — Flask REST API routing threat events and dashboard data
-- `init_db.py` — Database schema initialization and seed pipeline
-- `charts.js` — Real-time D3/Chart.js threat visualization layer
-- `profile.html` — Analyst profile and configuration interface
-
-**Security considerations:**
-- Input sanitization on all ingested threat indicators
-- Role-scoped data access patterns
-- Audit logging for analyst actions
-
-</td>
-<td width="45%" align="center">
-
-**Tech Stack**
-
-![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=111318)
-![Flask](https://img.shields.io/badge/Flask-2.x-000000?style=flat-square&logo=flask&logoColor=white&labelColor=111318)
-![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=flat-square&logo=sqlite&logoColor=white&labelColor=111318)
-![JavaScript](https://img.shields.io/badge/JavaScript-Charts-F7DF1E?style=flat-square&logo=javascript&logoColor=black&labelColor=111318)
-![HTML5](https://img.shields.io/badge/HTML5-Templates-E34F26?style=flat-square&logo=html5&logoColor=white&labelColor=111318)
-
-**Status**
-
-![Status](https://img.shields.io/badge/Status-Active_Development-EF4444?style=flat-square&labelColor=111318)
-![Type](https://img.shields.io/badge/Type-Security_Tool-292D35?style=flat-square&labelColor=111318)
-
-<br/>
-
-**[→ View Repository](https://github.com/[YOUR-USERNAME]/defence-cyber-shield)**
-&nbsp;·&nbsp;
-**[→ Read Docs](#)**
-
-</td>
-</tr>
-</table>
-
+`> projects.load()`
+🛡️ 01 / Defence Cyber Shield — Phishing Detection & Incident Portal
+A security-focused web application for analyzing suspicious email screenshots and escalating high-risk cases.
+Problem	My approach
+Suspicious emails can be difficult to assess quickly.	Extract text from screenshots, check for phishing indicators, assign a risk score, and provide a structured incident reporting workflow.
+What I worked on
+Screenshot analysis: OpenCV preprocessing and Tesseract OCR to extract text from uploaded email images.
+Risk scoring: Rule-based checks for urgency, suspicious links, greeting patterns, and email authentication clues when available.
+Triage: Low, medium, and high-risk classifications, with high-risk cases routed into an admin-facing complaint workflow.
+Application: Flask web routes, soldier/admin interfaces, and SQLite-backed records.
+Security basics: Password hashing, role-aware access, and CSRF protection in the application workflow.
+Tech: `Python` · `Flask` · `OpenCV` · `Tesseract OCR` · `SQLite` · `HTML/CSS/JavaScript`
 <details>
-<summary><strong>🔬 Architecture — Defence Cyber Shield</strong></summary>
-
+<summary><b>🔬 Show project workflow</b></summary>
 ```mermaid
-graph TB
-    subgraph INPUT["📥 Threat Input Layer"]
-        A[Network Events] --> D
-        B[Email / URL Feeds] --> D
-        C[Manual Analyst Input] --> D
-        D[Flask API Gateway app.py]
-    end
-
-    subgraph DETECTION["🧠 Detection Engine"]
-        D --> E[Input Sanitizer]
-        E --> F[Phishing Detector phishing_detector.py ML Classification]
-        F --> G{Threat Score}
-        G -->|HIGH| H[Critical Alert]
-        G -->|MEDIUM| I[Review Queue]
-        G -->|LOW| J[Benign Log]
-    end
-
-    subgraph STORAGE["🗄️ Persistence Layer"]
-        H --> K[(SQLite DB init_db.py)]
-        I --> K
-        J --> K
-    end
-
-    subgraph DASHBOARD["📊 Analyst Dashboard"]
-        K --> L[charts.js Real-time Viz]
-        K --> M[profile.html Analyst Interface]
-        L --> N[Threat Timeline]
-        L --> O[Risk Heatmap]
-        L --> P[Source Distribution]
-    end
+flowchart TD
+    A[User uploads email screenshot] --> B[OpenCV image preprocessing]
+    B --> C[Tesseract OCR]
+    C --> D[Extracted email text]
+    D --> E[Rule-based phishing indicators]
+    E --> F{Risk classification}
+    F -->|Low| G[Show low-risk result]
+    F -->|Medium| H[Show caution alert]
+    F -->|High| I[Create incident for admin review]
+    G --> J[(Application records)]
+    H --> J
+    I --> J
 ```
-
 </details>
-
+Project note: the phishing score uses defined rules; it should not be described as a trained machine-learning model without evidence of one.
 ---
-
-### 📦 `[PROJECT-2-NAME]` — [One-line description]
-
-> **[PLACEHOLDER]** — Add your second project here. Include the problem it solves, the tech stack, and a link to the repository. If you have no second project yet, remove this card or replace it with a "Currently Building" entry.
-
-<table>
-<tr>
-<td width="55%">
-
-**Problem:** [Describe the security or engineering problem]
-
-**Technical approach:** [Describe your solution and key implementation decisions]
-
-**Key components:**
-- [Component 1 — role in system]
-- [Component 2 — role in system]
-- [Component 3 — role in system]
-
-</td>
-<td width="45%" align="center">
-
-![Tech](https://img.shields.io/badge/[LANGUAGE]-[VERSION]-blue?style=flat-square&labelColor=111318)
-
-**[→ View Repository](https://github.com/[YOUR-USERNAME]/[REPO-NAME])**
-
-</td>
-</tr>
-</table>
-
----
-
-### 🔬 Currently Building
-
-> **[PLACEHOLDER — describe a current work-in-progress or learning project]**
-
-```
-operator@cyberops:~/projects/[wip-project]$ git status
-On branch main
-  modified:   src/[file].py
-  new file:   docs/architecture.md
-  new file:   tests/test_[module].py
-
-Target completion: [MONTH YEAR]
-```
-
----
-
-<!-- ─────────────────────────────────────────────────
-     TECHNICAL SKILLS MATRIX
-     ───────────────────────────────────────────────── -->
-
-## `> skills.enumerate()`
-
-<details open>
-<summary><strong>⚔️ Offensive Security</strong></summary>
-
-| Skill | Tools / Techniques | Level |
-|:---|:---|:---:|
-| Web Application Penetration Testing | Burp Suite · OWASP Top 10 · SQLi · XSS · IDOR | Learning |
-| Network Reconnaissance | Nmap · Netcat · Wireshark | Learning |
-| Vulnerability Assessment | Manual analysis · CVE research | Learning |
-| Social Engineering Analysis | Phishing indicator identification | Practicing |
-| CTF Methodology | TryHackMe · HackTheBox rooms | Active |
-
-</details>
-
+🍯 02 / Cowrie Honeypot — SSH Attack Observation Lab
+A hands-on defensive security lab for observing and understanding suspicious SSH activity.
+Set up Cowrie on an Ubuntu-based environment.
+Configured and tested the honeypot's SSH listening service in a lab.
+Generated test connections and examined captured logs and attacker interactions.
+Explored ideas for future alerting, log summarization, and repeated-source detection.
+Tech: `Ubuntu Linux` · `Cowrie` · `SSH` · `Python` · `VirtualBox` · `Linux Logs`
 <details>
-<summary><strong>🛡️ Defensive Security</strong></summary>
-
-| Skill | Tools / Techniques | Level |
-|:---|:---|:---:|
-| Threat Detection | Pattern matching · ML-based classification | Building |
-| Log Analysis | System logs · Application logs · Anomaly detection | Learning |
-| Incident Response Concepts | NIST framework · Triage methodology | Studying |
-| SIEM Concepts | Alert correlation · Dashboard design | Learning |
-| Network Traffic Analysis | Wireshark · Protocol dissection | Practicing |
-
-</details>
-
-<details>
-<summary><strong>🔐 Application Security</strong></summary>
-
-| Skill | Tools / Techniques | Level |
-|:---|:---|:---:|
-| Secure Coding Practices | Input validation · Output encoding · Least privilege | Practicing |
-| OWASP Top 10 | Injection · Auth failures · SSRF · Misconfiguration | Studying |
-| API Security | REST endpoint hardening · Auth token management | Learning |
-| Database Security | SQL injection defense · Query parameterization | Practicing |
-
-</details>
-
-<details>
-<summary><strong>💻 Programming and Automation</strong></summary>
-
-| Language / Tool | Use Case | Proficiency |
-|:---|:---|:---:|
-| Python | Security tooling · Data pipelines · ML integration | Proficient |
-| Flask | REST APIs · Web security dashboards | Proficient |
-| JavaScript | Frontend visualization · Chart rendering | Intermediate |
-| SQL / SQLite | Threat database design · Query optimization | Intermediate |
-| Bash / PowerShell | Automation · Lab scripting | Learning |
-| HTML / CSS | Security tool frontends | Intermediate |
-
-</details>
-
-<details>
-<summary><strong>🌐 Operating Systems and Networking</strong></summary>
-
-| Area | Detail |
-|:---|:---|
-| Linux | Kali Linux · Ubuntu — navigation, file system, process management |
-| Windows | Analysis environments · AD concepts |
-| Networking Fundamentals | TCP/IP · DNS · HTTP/S · OSI model |
-| Protocols | SSH · FTP · SMTP · HTTP — packet-level understanding |
-
-</details>
-
-<details>
-<summary><strong>☁️ DevSecOps and Cloud (Learning)</strong></summary>
-
-| Area | Status |
-|:---|:---:|
-| Git / GitHub — version control, branching, PR workflow | Active |
-| Docker — containerization basics | Learning |
-| CI/CD pipeline concepts | Studying |
-| Cloud security fundamentals (AWS/GCP) | [PLACEHOLDER — add if applicable] |
-
-</details>
-
-<details>
-<summary><strong>🤖 AI-Assisted Security Engineering</strong></summary>
-
-| Application | Detail |
-|:---|:---|
-| ML-based threat classification | Implemented in defence-cyber-shield phishing detector |
-| Security data analysis | Pattern recognition in threat datasets |
-| AI-augmented code review | Using LLM tools to identify logic vulnerabilities |
-
-</details>
-
----
-
-<!-- ─────────────────────────────────────────────────
-     SECURITY WORKFLOW — EXPANDABLE TERMINAL SECTIONS
-     ───────────────────────────────────────────────── -->
-
-## `> workflow.inspect()`
-
-<details>
-<summary><strong>🔍 Penetration Testing Workflow</strong></summary>
-
-```
-┌──────────────────────────────────────────────────────┐
-│  ENGAGEMENT LIFECYCLE — METHODOLOGY REFERENCE        │
-├──────────────────────────────────────────────────────┤
-│                                                      │
-│  [1] RECONNAISSANCE                                  │
-│      ├── Passive: OSINT, DNS enum, WHOIS             │
-│      └── Active:  Nmap, banner grabbing              │
-│                                                      │
-│  [2] SCANNING & ENUMERATION                          │
-│      ├── Service version detection                   │
-│      ├── Directory/endpoint brute-force              │
-│      └── SSL/TLS certificate analysis                │
-│                                                      │
-│  [3] VULNERABILITY IDENTIFICATION                    │
-│      ├── Manual code review                          │
-│      ├── CVE cross-reference                         │
-│      └── OWASP Top 10 checklist                      │
-│                                                      │
-│  [4] EXPLOITATION (Lab/CTF only)                     │
-│      ├── Controlled proof-of-concept                 │
-│      └── Documented with full evidence               │
-│                                                      │
-│  [5] REPORTING                                       │
-│      ├── Risk-rated findings                         │
-│      ├── Remediation recommendations                 │
-│      └── Technical + executive summary               │
-│                                                      │
-│  NOTE: All offensive techniques practiced in         │
-│  authorized lab environments only (TryHackMe,        │
-│  HackTheBox, personal lab VMs).                      │
-└──────────────────────────────────────────────────────┘
-```
-
-</details>
-
-<details>
-<summary><strong>🏗️ Security Tool Development Process</strong></summary>
-
+<summary><b>🔬 Show honeypot workflow</b></summary>
 ```mermaid
 flowchart LR
-    A[Define Threat Model] --> B[Design Architecture]
-    B --> C[Implement Core Logic]
-    C --> D[Write Tests]
-    D --> E{Security Review}
-    E -->|Issues found| C
-    E -->|Passes| F[Document and Deploy]
-    F --> G[Monitor and Iterate]
+    A[Authorized lab connection] --> B[Cowrie SSH honeypot]
+    B --> C[Session and event logs]
+    C --> D[Review commands and activity]
+    D --> E[Document observations]
 ```
-
 </details>
-
+---
+⚙️ 03 / CI/CD & DevSecOps Practice — Jenkins, Maven, Docker
+A set of practical pipeline and containerization exercises.
+Created and tested Jenkins pipeline stages for source checkout, Maven builds, and tests.
+Practiced publishing test results and building Docker images.
+Worked with branch and build parameters in pipeline configurations.
+Set up Jenkins and SonarQube lab environments to explore code-quality and security analysis workflows.
+Ran multi-container applications with Docker Compose.
+Tech: `Jenkins` · `Maven` · `Docker` · `Docker Compose` · `Git` · `GitHub` · `SonarQube` · `Java`
 <details>
-<summary><strong>📚 Current Learning Objectives</strong></summary>
-
+<summary><b>🔬 Show pipeline concept</b></summary>
+```mermaid
+flowchart LR
+    A[Git repository] --> B[Jenkins]
+    B --> C[Maven build and tests]
+    C --> D[Review test reports]
+    D --> E[Docker image build]
+    E --> F[Lab deployment]
 ```
-operator@cyberops:~/learning$ cat roadmap.md
-
-## Active
-  [x] Flask web application security patterns
-  [x] ML-based phishing detection implementation
-  [x] TryHackMe — [COMPLETED PATH NAME]
-  [ ] Complete OWASP WebGoat lab series
-  [ ] HackTheBox — Starting Point track completion
-  [ ] Build a network packet analyzer in Python
-
-## 2025 Targets
-  [ ] eJPT certification preparation
-  [ ] Contribute to an open-source security tool
-  [ ] Complete 50+ TryHackMe rooms
-  [ ] [PLACEHOLDER — add your specific goal]
-```
-
 </details>
-
 ---
-
-<!-- ─────────────────────────────────────────────────
-     ACHIEVEMENTS & CREDENTIALS
-     ───────────────────────────────────────────────── -->
-
-## `> credentials.verify()`
-
-<table>
-<tr>
-<td width="50%">
-
-### 🏅 Platforms and Labs
-
-| Platform | Status / Achievement |
-|:---|:---:|
-| TryHackMe | Active — [PLACEHOLDER: X rooms completed] |
-| HackTheBox | Active — [PLACEHOLDER: Starting Point] |
-| [PLACEHOLDER] | [Add additional platform] |
-
-</td>
-<td width="50%">
-
-### 📜 Certifications
-
-| Credential | Issuer | Status |
-|:---|:---|:---:|
-| [PLACEHOLDER] | [Issuer] | In Progress |
-| [PLACEHOLDER] | [Issuer] | Planned |
-
-> **Note:** Add only verified credentials. Do not list in-progress courses as earned certifications.
-
-</td>
-</tr>
-</table>
-
-### 🎯 CTF and Security Challenges
-
-| Challenge / Event | Category | Result | Notes |
-|:---|:---|:---:|:---|
-| [PLACEHOLDER — CTF name] | Web · Crypto · Forensics | [Rank/Flag captured] | [Key technique used] |
-| [PLACEHOLDER — Room name] | TryHackMe | Completed | [What you learned] |
-
-> **[PLACEHOLDER]** — Add your actual CTF write-ups and challenge completions here. Link to write-up posts if available.
-
+🚦 04 / ESP32 OCR Traffic Signal — Prototype
+A computer-vision and IoT experiment exploring emergency-vehicle priority signaling.
+Used a webcam with Python, OpenCV, and Tesseract to detect specific text or markers.
+Connected the detection logic to an ESP32 and a red/yellow/green signal module.
+Tested serial commands and hardware connections, and investigated LED control issues during prototyping.
+Tech: `ESP32` · `Python` · `OpenCV` · `Tesseract OCR` · `Arduino` · `Serial Communication`
+> These are hands-on academic and personal learning projects, not claims of production deployment.
+Explore my GitHub repositories
 ---
-
-<!-- ─────────────────────────────────────────────────
-     GITHUB ANALYTICS
-     ───────────────────────────────────────────────── -->
-
-## `> analytics.render()`
-
-<!-- IMPORTANT: Replace [YOUR-USERNAME] with your actual GitHub username in ALL URLs below -->
-
-<div align="center">
-
-<a href="https://github.com/[YOUR-USERNAME]">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=[YOUR-USERNAME]&show_icons=true&theme=dark&bg_color=08090C&border_color=292D35&icon_color=EF4444&title_color=F3F4F6&text_color=9CA3AF&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub stats for [YOUR-USERNAME]"/>
-</a>
-&nbsp;
-<a href="https://github.com/[YOUR-USERNAME]">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR-USERNAME]&layout=compact&theme=dark&bg_color=08090C&border_color=292D35&title_color=F3F4F6&text_color=9CA3AF&hide_border=false" alt="Top languages for [YOUR-USERNAME]"/>
-</a>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=[YOUR-USERNAME]&theme=dark&background=08090C&border=292D35&ring=EF4444&fire=FF7373&currStreakLabel=F3F4F6&sideLabels=9CA3AF&dates=9CA3AF" alt="GitHub streak for [YOUR-USERNAME]" width="600"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR-USERNAME]&bg_color=08090C&color=9CA3AF&line=EF4444&point=FF7373&area=true&area_color=EF444420&hide_border=true" alt="Contribution graph for [YOUR-USERNAME]" width="900"/>
-
-</div>
-
-> **Fallback:** If any analytics card fails to load, visit [github.com/[YOUR-USERNAME]](https://github.com/[YOUR-USERNAME]) directly to view contribution history.
-
+`> skills.enumerate()`
+<details open>
+<summary><b>🛡️ Cybersecurity & SOC</b></summary>
+Area	Tools / Concepts
+Network analysis	Wireshark, Nmap, TCP/IP, DNS, HTTP/HTTPS
+Security testing	Burp Suite fundamentals, OWASP concepts, authorized labs
+Defensive analysis	Linux logs, `journalctl`, phishing indicators, alert triage
+Hands-on labs	TryHackMe, picoCTF, OverTheWire Bandit, Kali Linux
+Security tools	Cowrie honeypot, VirusTotal analysis exercises
+</details>
+<details>
+<summary><b>💻 Languages & Software Development</b></summary>
+Technology	How I use it
+Java	Problem solving, loops, arrays, OOP fundamentals, coding practice
+Python	OCR, automation, cybersecurity projects
+Flask	Backend routes and web applications
+SQL / SQLite	Application data storage and queries
+HTML, CSS, JavaScript	Project interfaces
+Bash / PowerShell	Lab commands and scripting practice
+</details>
+<details>
+<summary><b>☁️ Cloud, DevOps & DevSecOps</b></summary>
+Technology	Experience
+AWS	Learning EC2, VPCs, subnets, security groups, core cloud concepts
+Docker & Docker Compose	Container images, running containers, multi-container labs
+Jenkins	CI/CD pipeline practice
+Maven	Java project builds and testing
+SonarQube	Setup and integration experiments
+Git & GitHub	Source control and collaboration workflow
+Linux & VirtualBox	Kali/Ubuntu labs and virtual machines
+</details>
 ---
+`> lab_progress.inspect()`
+Platform	My learning experience
+OverTheWire — Bandit	Linux file discovery, permissions, encoding, archive extraction, networking and SSH challenges
+TryHackMe	Networking fundamentals, Linux exercises, and SOC Level 1 learning
+picoCTF	Cryptography, forensics, Git, and general CTF problem solving
+OWASP Mobile Security labs	Exploring Android crackmes and application analysis in practice environments
+I only list courses, challenges, and certifications as completed when I can verify completion.
+---
+`> security_workflow.inspect()`
+<details>
+<summary><b>🔍 How I approach a security investigation</b></summary>
+```text
+1. UNDERSTAND   → Define the asset, objective, and possible threat.
+2. COLLECT      → Gather relevant logs, traffic, or application evidence.
+3. ANALYZE      → Look for indicators, suspicious patterns, and context.
+4. VALIDATE     → Check findings and reduce false positives.
+5. REPORT       → Explain the risk, evidence, and next action clearly.
+6. IMPROVE      → Learn from the investigation and refine the workflow.
 
-<!-- ─────────────────────────────────────────────────
-     SECURITY PRINCIPLES
-     ───────────────────────────────────────────────── -->
-
-## `> principles.display()`
-
+All security testing is limited to systems and lab environments where
+I have permission to test.
 ```
-┌──────────────────────────────────────────────────────────────────┐
-│  ENGINEERING PRINCIPLES                                          │
-├──────────────────────────────────────────────────────────────────┤
-│                                                                  │
-│  01  Understand the attack surface before writing a defence.     │
-│                                                                  │
-│  02  Code that can't be read can't be trusted.                   │
-│      Write clear, documented, auditable implementations.         │
-│                                                                  │
-│  03  Security is an engineering discipline, not a checklist.     │
-│      Build it into the architecture, not onto it.               │
-│                                                                  │
-│  04  Every claim needs evidence.                                 │
-│      CVEs cited. Tools tested. Lab environment documented.       │
-│                                                                  │
-│  05  Responsible disclosure. Always.                             │
-│      Offensive skills are used only in authorized contexts.      │
-│                                                                  │
-└──────────────────────────────────────────────────────────────────┘
-```
-
+</details>
+<details>
+<summary><b>📚 My learning roadmap</b></summary>
+[x] Start hands-on Linux and networking practice
+[x] Build an OCR-based security application prototype
+[x] Experiment with Cowrie SSH honeypots
+[x] Practice Jenkins, Docker, and Maven workflows
+[ ] Continue TryHackMe SOC Level 1 training
+[ ] Improve Java DSA and core programming fundamentals
+[ ] Build more security automation and log analysis projects
+[ ] Strengthen AWS and secure CI/CD skills
+</details>
 ---
-
-<!-- ─────────────────────────────────────────────────
-     CONTACT
-     ───────────────────────────────────────────────── -->
-
-## `> contact.init()`
-
+`> github_analytics.render()`
 <div align="center">
-
-<table>
-<tr>
-<td align="center" width="160">
-
-**GitHub**
-<br/>
-[![GitHub](https://img.shields.io/badge/@[YOUR--USERNAME]-111318?style=for-the-badge&logo=github&logoColor=white&labelColor=292D35)](https://github.com/[YOUR-USERNAME])
-
-</td>
-<td align="center" width="160">
-
-**LinkedIn**
-<br/>
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111318)](https://linkedin.com/in/[YOUR-LINKEDIN-HANDLE])
-
-</td>
-<td align="center" width="160">
-
-**Email**
-<br/>
-[![Email](https://img.shields.io/badge/Email-Contact-EF4444?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111318)](mailto:[YOUR-EMAIL@DOMAIN.COM])
-
-</td>
-<td align="center" width="160">
-
-**TryHackMe**
-<br/>
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Profile-1DBF73?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=111318)](https://tryhackme.com/p/[YOUR-THM-USERNAME])
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-```
-operator@cyberops:~$ echo "Open to security engineering roles, internships, and collaborations."
-Open to security engineering roles, internships, and collaborations.
-operator@cyberops:~$ █
-```
-
+![GitHub Profile](https://img.shields.io/badge/View-My%20GitHub%20Profile-EF4444?style=for-the-badge&logo=github&logoColor=white)
+<img src="https://github-readme-stats.vercel.app/api?username=seesivakumar717&show_icons=true&theme=github_dark&hide_border=true" alt="Tharun's GitHub stats" height="160" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=seesivakumar717&layout=compact&theme=github_dark&hide_border=true" alt="Tharun's top GitHub languages" height="160" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=seesivakumar717&theme=github-compact&hide_border=true" alt="Tharun's contribution activity graph" width="95%" />
+<sub>If an external stats card is temporarily unavailable, visit my GitHub profile using the link above.</sub>
 </div>
-
 ---
-
+`> connect.init()`
 <div align="center">
-
-<sub>Built with discipline · No fabricated metrics · No inflated claims · Evidence-first</sub>
-
-<sub><strong>CYBER//OPS</strong> profile · Updated [MONTH YEAR] · [YOUR NAME]</sub>
-
-![Profile views](https://komarev.com/ghpvc/?username=[YOUR-USERNAME]&color=EF4444&style=flat-square&label=profile+views)
-
+I'm interested in cybersecurity internships, SOC learning, DevSecOps projects, cloud engineering, and collaborating with other learners.
+![GitHub](https://img.shields.io/badge/GitHub-Connect-111318?style=for-the-badge&logo=github&logoColor=white)
+![Repositories](https://img.shields.io/badge/Explore-Projects-EF4444?style=for-the-badge&logo=github&logoColor=white)
+```text
+operator@tharun:~$ echo "Learn. Build. Defend. Repeat."
+Learn. Build. Defend. Repeat.
+```
+<sub>THARUN // CYBER OPS · Updated December 2026 · Projects and skills described without fabricated metrics or credentials.</sub>
+![Profile Views](https://komarev.com/ghpvc/?username=seesivakumar717&style=flat-square&color=EF4444&label=Profile+Views)
 </div>

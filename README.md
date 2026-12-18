@@ -6,15 +6,9 @@ I'm a third-year **Cyber Security student** at Sri Shakthi Institute of Engineer
 
 ## Investigation notes
 
-<a href="https://github.com/seesivakumar717/seesivakumar717/blob/main/notes/email-triage.md"><picture>
-  <source media="(max-width: 880px)" srcset="./assets/phishing-compact.svg">
-  <img src="./assets/phishing.svg" width="100%" alt="Defence Cyber Shield • Why did one test email score 66/100? Read the phishing triage case note.">
-</picture></a>
+<p><a href="https://github.com/seesivakumar717/seesivakumar717/blob/main/notes/email-triage.md"><picture><source media="(max-width: 880px)" srcset="./assets/phishing-compact.svg" /><img src="./assets/phishing.svg" width="100%" alt="Defence Cyber Shield • Why did one test email score 66/100? Read the phishing triage case note." /></picture></a></p>
 
-<a href="https://github.com/seesivakumar717/seesivakumar717/blob/main/notes/ssh-sessions.md"><picture>
-  <source media="(max-width: 880px)" srcset="./assets/sessions-compact.svg">
-  <img src="./assets/sessions.svg" width="100%" alt="Cowrie honeypot • Did the failed login lead to a shell? Read the SSH log analysis case note.">
-</picture></a>
+<p><a href="https://github.com/seesivakumar717/seesivakumar717/blob/main/notes/ssh-sessions.md"><picture><source media="(max-width: 880px)" srcset="./assets/sessions-compact.svg" /><img src="./assets/sessions.svg" width="100%" alt="Cowrie honeypot • Did the failed login lead to a shell? Read the SSH log analysis case note." /></picture></a></p>
 
 ## Project code
 

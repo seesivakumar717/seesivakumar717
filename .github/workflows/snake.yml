@@ -1,0 +1,41 @@
+name: Pink contribution snake
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 0 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/snake.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Draw the light and dark contribution calendars
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?color_snake=#FF69B4&color_dots=#F5EDF3,#FCE4EC,#F8BBD0,#EF93C4,#BA296B
+            dist/github-snake-dark.svg?color_snake=#FF69B4&color_dots=#251B28,#5C294A,#A04876,#EF93C4,#F8BBD0
+      - name: Verify both images
+        run: |
+          test -s dist/github-snake.svg
+          test -s dist/github-snake-dark.svg
+      - name: Publish only the generated images on profile-snake
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5
+        with:
+          target_branch: profile-snake
+          build_dir: dist
+          keep_history: true
+          allow_empty_commit: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

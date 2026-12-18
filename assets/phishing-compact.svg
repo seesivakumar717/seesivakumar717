@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="302" viewBox="0 0 420 302" role="img" aria-labelledby="heading desc">
+  <title id="heading">Defence Cyber Shield | PHISHING TRIAGE</title>
+  <desc id="desc">Why did one email score 66/100? Open the case note.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2="0.25"><stop stop-color="#08162b"/><stop offset="1" stop-color="#0c1b32"/></linearGradient>
+    <radialGradient id="haze" cx="98%" cy="18%" r="65%"><stop stop-color="#0e303c"/><stop offset="1" stop-color="#0e303c" stop-opacity="0"/></radialGradient>
+    <pattern id="fog" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#55ead5" opacity=".135"/></pattern>
+    <style>
+      text {font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;}
+      .tag {font-family: 'SFMono-Regular',Consolas,'Liberation Mono',monospace;}
+      @media (prefers-reduced-motion: no-preference) {
+        .trace {stroke-dasharray: 6 6; animation: trace 4s linear infinite}
+        @keyframes trace { to { stroke-dashoffset: -48; } }
+        .score {transform-box:fill-box;transform-origin:left;animation: fillbar 1.2s cubic-bezier(.22,.61,.36,1) both}
+        @keyframes fillbar {from { transform:scaleX(0) } to {transform:scaleX(1)}}
+      }
+    </style>
+  </defs>
+  <rect width="420" height="302" rx="17" fill="url(#night)"/>
+  <rect width="420" height="302" rx="17" fill="url(#haze)"/>
+  <rect x="266" width="154" height="110" rx="17" fill="url(#fog)"/>
+  <rect x=".7" y=".7" width="418.6" height="300.6" rx="16.5" fill="none" stroke="#263b55" stroke-width="1.4"/>
+<path d="M2 5H22V19H2ZM2 6L12 13L22 6" transform="translate(23 21) scale(.92)" stroke="#55ead5" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="56" y="37" class="tag" font-size="14" font-weight="700" fill="#55ead5" text-anchor="start" letter-spacing="1.7">PHISHING TRIAGE</text>
+  <text x="22" y="77" class="body" font-size="29" font-weight="700" fill="#f5f9ff" text-anchor="start" letter-spacing="-0.85">Defence Cyber Shield</text>
+  <text x="23" y="106" class="body" font-size="18" font-weight="400" fill="#c1d2e6" text-anchor="start" letter-spacing="0">Why did one email score 66/100?</text>
+  <text x="23" y="276" class="body" font-size="16" font-weight="600" fill="#55ead5" text-anchor="start" letter-spacing="0">Read case note</text>
+<path d="M0 0h15m-6 -6l6 6l-6 6" transform="translate(151 270)" stroke="#55ead5" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M23 125 L395 125" stroke="#2c405c" stroke-width="1" fill="none" />
+<g transform="translate(23 139) scale(.908)">
+  <text x="0" y="28" class="body" font-size="20" font-weight="600" fill="#dbe6fa" text-anchor="start" letter-spacing="0">Test message</text>
+  <text x="409" y="30" class="body" font-size="31" font-weight="700" fill="#fbfdff" text-anchor="end" letter-spacing="-0.8">66 / 100</text>
+  <rect x="0" y="51" width="408" height="16" fill="#263b55" rx="4" />
+<g class="score">
+  <rect x="0" y="51" width="102" height="16" fill="#55ead5" rx="4" />
+  <rect x="106" y="51" width="164" height="16" fill="#a398fc" rx="4" />
+</g>
+  <path d="M20.4 51 L20.4 67" stroke="#0b182c" stroke-width="2" fill="none" />
+  <path d="M40.8 51 L40.8 67" stroke="#0b182c" stroke-width="2" fill="none" />
+  <path d="M61.199999999999996 51 L61.199999999999996 67" stroke="#0b182c" stroke-width="2" fill="none" />
+  <path d="M81.6 51 L81.6 67" stroke="#0b182c" stroke-width="2" fill="none" />
+  <path d="M102.0 51 L102.0 67" stroke="#0b182c" stroke-width="2" fill="none" />
+  <path d="M122.39999999999999 51 L122.39999999999999 67" stroke="#0b182c" stroke-width="2" fill="none" />
+  <path d="M142.79999999999998 51 L142.79999999999998 67" stroke="#0b182c" stroke-width="2" fill="none" />
+  <path d="M163.2 51 L163.2 67" stroke="#0b182c" stroke-width="2" fill="none" />
+  <path d="M183.6 51 L183.6 67" stroke="#0b182c" stroke-width="2" fill="none" />
+  <path d="M204.0 51 L204.0 67" stroke="#0b182c" stroke-width="2" fill="none" />
+  <path d="M224.39999999999998 51 L224.39999999999998 67" stroke="#0b182c" stroke-width="2" fill="none" />
+  <path d="M244.79999999999998 51 L244.79999999999998 67" stroke="#0b182c" stroke-width="2" fill="none" />
+  <path d="M265.2 51 L265.2 67" stroke="#0b182c" stroke-width="2" fill="none" />
+  <path d="M285.59999999999997 51 L285.59999999999997 67" stroke="#0b182c" stroke-width="2" fill="none" />
+  <path d="M306.0 51 L306.0 67" stroke="#0b182c" stroke-width="2" fill="none" />
+  <path d="M326.4 51 L326.4 67" stroke="#0b182c" stroke-width="2" fill="none" />
+  <path d="M346.79999999999995 51 L346.79999999999995 67" stroke="#0b182c" stroke-width="2" fill="none" />
+  <path d="M367.2 51 L367.2 67" stroke="#0b182c" stroke-width="2" fill="none" />
+  <path d="M387.59999999999997 51 L387.59999999999997 67" stroke="#0b182c" stroke-width="2" fill="none" />
+  <rect x="0" y="91" width="12" height="12" fill="#55ead5" rx="3" />
+  <text x="20" y="104" class="body" font-size="18" font-weight="500" fill="#d4e1f3" text-anchor="start" letter-spacing="0">Urgency +25</text>
+  <rect x="180" y="91" width="12" height="12" fill="#a398fc" rx="3" />
+  <text x="200" y="104" class="body" font-size="18" font-weight="500" fill="#d4e1f3" text-anchor="start" letter-spacing="0">Credential terms +41</text>
+</g>
+</svg>

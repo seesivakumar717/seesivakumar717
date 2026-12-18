@@ -1,75 +1,34 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Tharun Sivakumar · Cybersecurity, threat detection and DevSecOps · Open to internships">
+  <img src="./assets/night-shift.webp" width="100%" alt="Tharun Sivakumar — Aspiring Cybersecurity Analyst">
 </p>
 
-## `> whoami`
+I'm a third-year **Cyber Security student** at Sri Shakthi Institute of Engineering and Technology in Coimbatore. I'm looking for a **SOC internship** where I can investigate suspicious emails and trace activity through logs.
 
-I’m **Tharun Sivakumar**, a third-year B.Tech student studying Computer Science and Engineering (Cyber Security) at Sri Shakthi Institute of Engineering and Technology, Coimbatore.
+## Investigation notes
 
-**How much can you tell about a suspicious email from a screenshot?** That question led me to build Defence Cyber Shield. A screenshot might show an urgent password request while hiding the actual destination of a link. I designed the score to help a reviewer decide what to investigate next.
+<a href="https://github.com/seesivakumar717/seesivakumar717/blob/main/notes/email-triage.md"><picture>
+  <source media="(max-width: 880px)" srcset="./assets/phishing-compact.svg">
+  <img src="./assets/phishing.svg" width="100%" alt="Defence Cyber Shield • Why did one test email score 66/100? Read the phishing triage case note.">
+</picture></a>
 
-I’m looking for **SOC and DevSecOps internships** where I can work on alert triage, security automation and cloud infrastructure.
+<a href="https://github.com/seesivakumar717/seesivakumar717/blob/main/notes/ssh-sessions.md"><picture>
+  <source media="(max-width: 880px)" srcset="./assets/sessions-compact.svg">
+  <img src="./assets/sessions.svg" width="100%" alt="Cowrie honeypot • Did the failed login lead to a shell? Read the SSH log analysis case note.">
+</picture></a>
 
-## `> projects.load()`
+## Project code
 
-### [Defence Cyber Shield](https://github.com/seesivakumar717/Defence-cyber-shield)
+**[Defence Cyber Shield ↗](https://github.com/seesivakumar717/Defence-cyber-shield)**  
+I built a Flask portal that reads email screenshots with OCR and opens an incident for high-risk reports.
 
-Users can report suspicious emails without forwarding them. The portal extracts text with OCR, applies phishing rules and opens an incident for high-risk reports.
+**[BEL SecureChain ↗](https://github.com/seesivakumar717/SecureChain/tree/main/SecureChain)**  
+A hackathon prototype that checks a person's digital credentials, role and facility permissions before granting access.
 
-`Python` · `Flask` · `PostgreSQL` · `OCR`
+**[Java CI/CD pipeline ↗](https://github.com/seesivakumar717/Mave_Project1/blob/main/Devops_Maven-main/Jenkinsfile)**  
+My Jenkins pipeline builds a Java app with Maven and publishes the test results even if a test fails.
 
-<details>
-<summary>Follow a screenshot through the portal</summary>
+## In my lab
 
-```mermaid
-flowchart TD
-    A[Upload an email screenshot] --> B[Extract visible text with OCR]
-    B --> C[Look for urgent language, credential requests and suspicious URLs]
-    C --> D{Risk level}
-    D -->|Low| E[Show the result]
-    D -->|Medium| F[Show a warning]
-    D -->|High| G[Open an incident for admin review]
-```
+I use **Wireshark** to inspect packets, **Cowrie** to record SSH sessions and **journalctl** to review Linux events. I'm practicing alert triage and escalation through **TryHackMe SOC Level 1**.
 
-</details>
-
-### [BEL SecureChain](https://github.com/seesivakumar717/SecureChain/tree/main/SecureChain)
-
-A hackathon prototype for checking access to restricted facilities. It checks whether a digital identity is still valid, which role the person holds and whether their credentials cover the requested facility.
-
-`TypeScript` · `Solidity` · `Prisma` · `Verifiable credentials`
-
-### [Java CI/CD pipeline](https://github.com/seesivakumar717/Mave_Project1/tree/main/Devops_Maven-main)
-
-My Jenkins pipeline builds a Java calculator with Maven, runs unit tests and archives the JAR. The [Jenkinsfile](https://github.com/seesivakumar717/Mave_Project1/blob/main/Devops_Maven-main/Jenkinsfile) publishes the test results even when a test fails.
-
-`Java` · `Jenkins` · `Maven` · `JUnit` · `Docker`
-
-## `> lab.notes`
-
-| Lab | What I practiced |
-| :--- | :--- |
-| **Cowrie SSH honeypot** | Connected to a honeypot in my Ubuntu lab and traced the commands from a test session in its event logs. |
-| **ESP32 traffic signal** | Used OpenCV and Tesseract to recognize text from a webcam, then tested serial commands to control a model signal. |
-| **AWS networking** | Set up a VPC lab and explored how subnets and security groups affect communication between two hosts. |
-| **TryHackMe SOC Level 1** | Practicing how to interpret an alert, collect supporting evidence and decide when to escalate. |
-
-<details>
-<summary><b>Tools and practice platforms</b></summary>
-
-- **Network and log analysis** — Wireshark, Nmap, Linux logs, journalctl and Cowrie
-- **Development** — Java, Python, Flask, SQL, Bash and Git
-- **Cloud and delivery** — AWS, Jenkins, Maven, Docker Compose and SonarQube
-- **Practice** — TryHackMe, picoCTF and OverTheWire Bandit
-
-</details>
-
-## `> git log`
-
-Latest commits by project
-
-[![Defence Cyber Shield latest commit](https://img.shields.io/github/last-commit/seesivakumar717/Defence-cyber-shield?style=flat-square&label=Defence%20Cyber%20Shield&labelColor=161B22&color=CB3A45)](https://github.com/seesivakumar717/Defence-cyber-shield/commits/main/)
-[![SecureChain latest commit](https://img.shields.io/github/last-commit/seesivakumar717/SecureChain?style=flat-square&label=SecureChain&labelColor=161B22&color=CB3A45)](https://github.com/seesivakumar717/SecureChain/commits/main/)
-[![Java pipeline latest commit](https://img.shields.io/github/last-commit/seesivakumar717/Mave_Project1?style=flat-square&label=Java%20CI%2FCD&labelColor=161B22&color=CB3A45)](https://github.com/seesivakumar717/Mave_Project1/commits/main/)
-
-[Explore all my repositories →](https://github.com/seesivakumar717?tab=repositories)
+[Browse my repositories →](https://github.com/seesivakumar717?tab=repositories)

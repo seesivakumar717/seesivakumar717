@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="204" viewBox="0 0 960 204" role="img" aria-labelledby="heading desc">
+  <title id="heading">Cowrie honeypot | SSH LOG ANALYSIS</title>
+  <desc id="desc">Did the failed login lead to a shell? Open the case note.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2="0.25"><stop stop-color="#08162b"/><stop offset="1" stop-color="#0c1b32"/></linearGradient>
+    <radialGradient id="haze" cx="98%" cy="18%" r="65%"><stop stop-color="#242145"/><stop offset="1" stop-color="#242145" stop-opacity="0"/></radialGradient>
+    <pattern id="fog" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#bdadff" opacity=".135"/></pattern>
+    <style>
+      text {font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;}
+      .tag {font-family: 'SFMono-Regular',Consolas,'Liberation Mono',monospace;}
+      @media (prefers-reduced-motion: no-preference) {
+        .trace {stroke-dasharray: 6 6; animation: trace 4s linear infinite}
+        @keyframes trace { to { stroke-dashoffset: -48; } }
+        .score {transform-box:fill-box;transform-origin:left;animation: fillbar 1.2s cubic-bezier(.22,.61,.36,1) both}
+        @keyframes fillbar {from { transform:scaleX(0) } to {transform:scaleX(1)}}
+      }
+    </style>
+  </defs>
+  <rect width="960" height="204" rx="17" fill="url(#night)"/>
+  <rect width="960" height="204" rx="17" fill="url(#haze)"/>
+  <rect x="806" width="154" height="204" rx="17" fill="url(#fog)"/>
+  <rect x=".7" y=".7" width="958.6" height="202.6" rx="16.5" fill="none" stroke="#263b55" stroke-width="1.4"/>
+<path d="M3 5L10 12L3 19M12 19H21" transform="translate(35 27) scale(.92)" stroke="#bdadff" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="68" y="43" class="tag" font-size="15" font-weight="700" fill="#bdadff" text-anchor="start" letter-spacing="1.7">SSH LOG ANALYSIS</text>
+  <text x="34" y="96" class="body" font-size="38" font-weight="700" fill="#f5f9ff" text-anchor="start" letter-spacing="-0.85">Cowrie honeypot</text>
+  <text x="35" y="130" class="body" font-size="22" font-weight="400" fill="#c1d2e6" text-anchor="start" letter-spacing="0">Did the failed login lead to a shell?</text>
+  <text x="35" y="174" class="body" font-size="18" font-weight="600" fill="#bdadff" text-anchor="start" letter-spacing="0">Read case note</text>
+<path d="M0 0h15m-6 -6l6 6l-6 6" transform="translate(178 168)" stroke="#bdadff" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M481 30 L481 174" stroke="#2b405b" stroke-width="1" fill="none" />
+<g transform="translate(519 44)">
+  <text x="0" y="17" class="body" font-size="19" font-weight="600" fill="#dbe6fa" text-anchor="start" letter-spacing="0">Sample sessions</text>
+  <text x="405" y="17" class="tag" font-size="16" font-weight="600" fill="#a6b9d2" text-anchor="end" letter-spacing="1.2">SSH</text>
+  <text x="0" y="57" class="tag" font-size="18" font-weight="600" fill="#d2def4" text-anchor="start" letter-spacing="0">A</text>
+  <path d="M37 51 L404 51" stroke="#334868" stroke-width="1.4" fill="none" />
+<circle cx="37" cy="51" r="4" fill="#8c9fbe"/>
+  <path d="M37 51 L117 51" stroke="#ffac99" stroke-width="2" fill="none" class="trace"/>
+  <rect x="115" y="35" width="102" height="32" fill="#3e293b" rx="7" />
+  <text x="166" y="57" class="body" font-size="17" font-weight="600" fill="#ffb9a9" text-anchor="middle" letter-spacing="0">Failed</text>
+  <path d="M217 51 L330 51" stroke="#657b98" stroke-width="1.5" fill="none" stroke-dasharray="3 5"/>
+  <rect x="327" y="36" width="81" height="30" fill="#20334f" rx="7" />
+  <text x="367" y="57" class="body" font-size="16" font-weight="500" fill="#c8d8f3" text-anchor="middle" letter-spacing="0">Closed</text>
+  <text x="0" y="105" class="tag" font-size="18" font-weight="600" fill="#d2def4" text-anchor="start" letter-spacing="0">B</text>
+  <path d="M37 99 L404 99" stroke="#334868" stroke-width="1.4" fill="none" />
+<circle cx="37" cy="99" r="4" fill="#8c9fbe"/>
+  <path d="M37 99 L327 99" stroke="#aa98fa" stroke-width="2" fill="none" class="trace"/>
+  <rect x="115" y="83" width="102" height="32" fill="#2c2952" rx="7" />
+  <text x="166" y="105" class="body" font-size="17" font-weight="600" fill="#d0c6ff" text-anchor="middle" letter-spacing="0">Login</text>
+  <rect x="327" y="83" width="81" height="32" fill="#133d46" rx="7" />
+  <text x="367" y="105" class="body" font-size="17" font-weight="600" fill="#70f0d9" text-anchor="middle" letter-spacing="0">Shell</text>
+</g>
+</svg>

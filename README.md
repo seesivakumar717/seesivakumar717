@@ -23,7 +23,7 @@
   <img src="https://komarev.com/ghpvc/?username=seesivakumar717&amp;label=PROFILE+VIEWS&amp;color=FF69B4&amp;style=for-the-badge" alt="Profile views">
 </p>
 
-<p align="center"><em>When an alert fires, I ask one question first. What triggered it?</em></p>
+<p align="center"><em>I start every investigation by looking for the evidence behind the alert.</em></p>
 
 <h2 align="center">🌸 About Me</h2>
 
@@ -113,7 +113,7 @@
     </td>
     <td width="50%" align="center" valign="top">
       <h3>⚙️ Java CI/CD Pipeline</h3>
-      <p>I configured Jenkins to build a Java app with Maven, archive the JAR and publish JUnit results even when a test fails.</p>
+      <p>I set up a Jenkins pipeline to build and package a Java app with Maven. It publishes JUnit results even when a test fails, so I can trace the failure.</p>
       <p><img src="https://skillicons.dev/icons?i=jenkins,maven,java,git&amp;theme=dark" height="36" alt="Jenkins, Maven, Java and Git"></p>
       <a href="https://github.com/seesivakumar717/Mave_Project1/blob/main/Devops_Maven-main/Jenkinsfile"><img src="https://img.shields.io/badge/View%20Pipeline-EF93C4?style=for-the-badge&amp;logo=github&amp;logoColor=342033" alt="View my Jenkinsfile"></a>
     </td>
@@ -157,14 +157,14 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=seesivakumar717&amp;bg_color=160F1A&amp;color=F8BBD0&amp;line=FF69B4&amp;point=F8BBD0&amp;area=true&amp;area_color=EF93C4&amp;hide_border=true&amp;hide_title=true&amp;radius=14">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=seesivakumar717&amp;bg_color=FFF7FB&amp;color=952C62&amp;line=FF69B4&amp;point=9C2864&amp;area=true&amp;area_color=F8BBD0&amp;hide_border=true&amp;hide_title=true&amp;radius=14" width="96%" alt="My recent GitHub contribution activity">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/seesivakumar717/seesivakumar717/profile-snake/activity-dark.svg">
+    <img src="https://raw.githubusercontent.com/seesivakumar717/seesivakumar717/profile-snake/activity.svg" width="96%" alt="My recent GitHub contribution activity">
   </picture>
 </p>
 
 <h2 align="center">🐍 Contribution Snake</h2>
 
-<!-- The GitHub Action in .github/workflows/snake.yml refreshes both images daily on profile-snake. -->
+<!-- The GitHub Action in .github/workflows/snake.yml refreshes the chart and snake images daily on profile-snake. -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/seesivakumar717/seesivakumar717/profile-snake/github-snake-dark.svg">

@@ -1,11 +1,11 @@
-name: Pink contribution snake
+name: Pink contribution snake and activity chart
 on:
   workflow_dispatch:
   schedule:
     - cron: '23 0 * * *'
   push:
     branches: [main]
-    paths: ['.github/workflows/snake.yml']
+    paths: ['.github/workflows/snake.yml', '.github/scripts/activity.py']
 
 permissions:
   contents: write
@@ -19,6 +19,27 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Check out the chart renderer
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+          sparse-checkout: .github/scripts
+      - name: Draw activity from the repository owner's contribution calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -eo pipefail
+          gh api graphql -f login="$GITHUB_REPOSITORY_OWNER" -f query='
+            query($login: String!) {
+              user(login: $login) {
+                contributionsCollection {
+                  contributionCalendar {
+                    weeks { contributionDays { date contributionCount } }
+                  }
+                }
+              }
+            }' | python3 .github/scripts/activity.py
       - name: Draw the light and dark contribution calendars
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
@@ -26,8 +47,10 @@ jobs:
           outputs: |
             dist/github-snake.svg?color_snake=#FF69B4&color_dots=#F5EDF3,#FCE4EC,#F8BBD0,#EF93C4,#BA296B
             dist/github-snake-dark.svg?color_snake=#FF69B4&color_dots=#251B28,#5C294A,#A04876,#EF93C4,#F8BBD0
-      - name: Verify both images
+      - name: Verify all four images
         run: |
+          test -s dist/activity.svg
+          test -s dist/activity-dark.svg
           test -s dist/github-snake.svg
           test -s dist/github-snake-dark.svg
       - name: Publish only the generated images on profile-snake

@@ -1,51 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="204" viewBox="0 0 960 204" role="img" aria-labelledby="heading desc">
-  <title id="heading">Cowrie honeypot | SSH LOG ANALYSIS</title>
-  <desc id="desc">Did the failed login lead to a shell? Open the case note.</desc>
-  <defs>
-    <linearGradient id="night" x2="1" y2="0.25"><stop stop-color="#08162b"/><stop offset="1" stop-color="#0c1b32"/></linearGradient>
-    <radialGradient id="haze" cx="98%" cy="18%" r="65%"><stop stop-color="#242145"/><stop offset="1" stop-color="#242145" stop-opacity="0"/></radialGradient>
-    <pattern id="fog" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#bdadff" opacity=".135"/></pattern>
-    <style>
-      text {font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;}
-      .tag {font-family: 'SFMono-Regular',Consolas,'Liberation Mono',monospace;}
-      @media (prefers-reduced-motion: no-preference) {
-        .trace {stroke-dasharray: 6 6; animation: trace 4s linear infinite}
-        @keyframes trace { to { stroke-dashoffset: -48; } }
-        .score {transform-box:fill-box;transform-origin:left;animation: fillbar 1.2s cubic-bezier(.22,.61,.36,1) both}
-        @keyframes fillbar {from { transform:scaleX(0) } to {transform:scaleX(1)}}
-      }
-    </style>
-  </defs>
-  <rect width="960" height="204" rx="17" fill="url(#night)"/>
-  <rect width="960" height="204" rx="17" fill="url(#haze)"/>
-  <rect x="806" width="154" height="204" rx="17" fill="url(#fog)"/>
-  <rect x=".7" y=".7" width="958.6" height="202.6" rx="16.5" fill="none" stroke="#263b55" stroke-width="1.4"/>
-<path d="M3 5L10 12L3 19M12 19H21" transform="translate(35 27) scale(.92)" stroke="#bdadff" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="68" y="43" class="tag" font-size="15" font-weight="700" fill="#bdadff" text-anchor="start" letter-spacing="1.7">SSH LOG ANALYSIS</text>
-  <text x="34" y="96" class="body" font-size="38" font-weight="700" fill="#f5f9ff" text-anchor="start" letter-spacing="-0.85">Cowrie honeypot</text>
-  <text x="35" y="130" class="body" font-size="22" font-weight="400" fill="#c1d2e6" text-anchor="start" letter-spacing="0">Did the failed login lead to a shell?</text>
-  <text x="35" y="174" class="body" font-size="18" font-weight="600" fill="#bdadff" text-anchor="start" letter-spacing="0">Read case note</text>
-<path d="M0 0h15m-6 -6l6 6l-6 6" transform="translate(178 168)" stroke="#bdadff" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M481 30 L481 174" stroke="#2b405b" stroke-width="1" fill="none" />
-<g transform="translate(519 44)">
-  <text x="0" y="17" class="body" font-size="19" font-weight="600" fill="#dbe6fa" text-anchor="start" letter-spacing="0">Sample sessions</text>
-  <text x="405" y="17" class="tag" font-size="16" font-weight="600" fill="#a6b9d2" text-anchor="end" letter-spacing="1.2">SSH</text>
-  <text x="0" y="57" class="tag" font-size="18" font-weight="600" fill="#d2def4" text-anchor="start" letter-spacing="0">A</text>
-  <path d="M37 51 L404 51" stroke="#334868" stroke-width="1.4" fill="none" />
-<circle cx="37" cy="51" r="4" fill="#8c9fbe"/>
-  <path d="M37 51 L117 51" stroke="#ffac99" stroke-width="2" fill="none" class="trace"/>
-  <rect x="115" y="35" width="102" height="32" fill="#3e293b" rx="7" />
-  <text x="166" y="57" class="body" font-size="17" font-weight="600" fill="#ffb9a9" text-anchor="middle" letter-spacing="0">Failed</text>
-  <path d="M217 51 L330 51" stroke="#657b98" stroke-width="1.5" fill="none" stroke-dasharray="3 5"/>
-  <rect x="327" y="36" width="81" height="30" fill="#20334f" rx="7" />
-  <text x="367" y="57" class="body" font-size="16" font-weight="500" fill="#c8d8f3" text-anchor="middle" letter-spacing="0">Closed</text>
-  <text x="0" y="105" class="tag" font-size="18" font-weight="600" fill="#d2def4" text-anchor="start" letter-spacing="0">B</text>
-  <path d="M37 99 L404 99" stroke="#334868" stroke-width="1.4" fill="none" />
-<circle cx="37" cy="99" r="4" fill="#8c9fbe"/>
-  <path d="M37 99 L327 99" stroke="#aa98fa" stroke-width="2" fill="none" class="trace"/>
-  <rect x="115" y="83" width="102" height="32" fill="#2c2952" rx="7" />
-  <text x="166" y="105" class="body" font-size="17" font-weight="600" fill="#d0c6ff" text-anchor="middle" letter-spacing="0">Login</text>
-  <rect x="327" y="83" width="81" height="32" fill="#133d46" rx="7" />
-  <text x="367" y="105" class="body" font-size="17" font-weight="600" fill="#70f0d9" text-anchor="middle" letter-spacing="0">Shell</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="232" viewBox="0 0 1024 232" role="img" aria-labelledby="title desc">
+<title id="title">Cowrie honeypot · SSH LOG ANALYSIS</title><desc id="desc">Did a failed login lead to a shell? In this lab example, session A closed after a failed login. Session B reached a simulated shell. Read the case note.</desc>
+<defs>
+<style>
+@media (prefers-color-scheme:light) {
+[fill="#0a152b"] {fill:#f6f9ff}
+[fill="#f4f8ff"] {fill:#0b1c38}
+[fill="#cad8f0"] {fill:#2f4461}
+[fill="#b3c6df"] {fill:#486180}
+[stroke="#b3c6df"] {stroke:#486180}
+[stroke="#293b59"] {stroke:#cfdbeb}
+[fill="#5df1db"] {fill:#02776d}
+[stroke="#5df1db"] {stroke:#02776d}
+[fill="#b8a5ff"] {fill:#6443c7}
+[stroke="#b8a5ff"] {stroke:#6443c7}
+[fill="#ffad88"] {fill:#bb451c}
+[stroke="#ffad88"] {stroke:#bb451c}
+}
+text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.mono {font-family:Consolas,"Liberation Mono",monospace}
+@media (prefers-reduced-motion:no-preference) {
+ .ring {animation:reveal 8s cubic-bezier(.4,0,.26,1) infinite}
+ .tick {animation:beat 8s ease-in-out infinite}
+ .run {animation:advance 8s linear infinite}
+ .pulse {animation:ripple 8s ease-out infinite}
+}
+@keyframes reveal {0%,100% {stroke-dashoffset:0} 8% {stroke-dashoffset:var(--length)} 27%,95% {stroke-dashoffset:0}}
+@keyframes beat {0%,5%,27%,100% {opacity:.74} 16% {opacity:1;transform:translateX(4px)}}
+@keyframes advance {0% {stroke-dashoffset:20;opacity:.1} 3% {opacity:1} 59% {stroke-dashoffset:-376;opacity:1} 60%,100% {stroke-dashoffset:-376;opacity:0}}
+@keyframes ripple {0%,4% {opacity:.7;transform:scale(.7)} 19%,100% {opacity:0;transform:scale(1.7)}}
+</style>
+<pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#b3c6df" opacity=".13"/></pattern>
+</defs>
+<rect x=".9" y=".9" width="1022.2" height="230.2" rx="20" fill="#0a152b" stroke="#293b59" stroke-width="1.8"/>
+<rect x="880" y="5" width="138" height="87" rx="20" fill="url(#dots)"/>
+<path d="M3 4L11 12L3 20M13 20H22" transform="translate(36 31)" fill="none" stroke="#b8a5ff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="49" fill="#b8a5ff" class="mono" font-size="17" font-weight="700" letter-spacing="1.9" text-anchor="start">SSH LOG ANALYSIS</text>
+<path d="M48.28 108.56Q43.08 108.56 40.04 105.66Q37 102.76 37 97.36V90.64Q37 85.24 40.04 82.34Q43.08 79.44 48.28 79.44Q53.44 79.44 56.26 82.26Q59.08 85.08 59.08 90V90.24H53.88V89.84Q53.88 87.36 52.5 85.76Q51.12 84.16 48.28 84.16Q45.48 84.16 43.88 85.88Q42.28 87.6 42.28 90.56V97.44Q42.28 100.36 43.88 102.1Q45.48 103.84 48.28 103.84Q51.12 103.84 52.5 102.22Q53.88 100.6 53.88 98.16V97.44H59.08V98Q59.08 102.92 56.26 105.74Q53.44 108.56 48.28 108.56ZM71.76 108.56Q68.8 108.56 66.44 107.36Q64.08 106.16 62.72 103.88Q61.36 101.6 61.36 98.4V97.76Q61.36 94.56 62.72 92.28Q64.08 90 66.44 88.8Q68.8 87.6 71.76 87.6Q74.72 87.6 77.08 88.8Q79.44 90 80.8 92.28Q82.16 94.56 82.16 97.76V98.4Q82.16 101.6 80.8 103.88Q79.44 106.16 77.08 107.36Q74.72 108.56 71.76 108.56ZM71.76 104.08Q74.08 104.08 75.6 102.58Q77.12 101.08 77.12 98.28V97.88Q77.12 95.08 75.62 93.58Q74.12 92.08 71.76 92.08Q69.44 92.08 67.92 93.58Q66.4 95.08 66.4 97.88V98.28Q66.4 101.08 67.92 102.58Q69.44 104.08 71.76 104.08ZM87.16 108 84.36 88.16H89.36L91.12 104.6H91.84L94.4 88.16H102.48L105.04 104.6H105.76L107.52 88.16H112.52L109.72 108H101.36L98.8 91.56H98.08L95.52 108ZM115.68 108V88.16H120.64V90.4H121.36Q121.8 89.2 122.82 88.64Q123.84 88.08 125.2 88.08H127.6V92.56H125.12Q123.2 92.56 121.96 93.58Q120.72 94.6 120.72 96.72V108ZM130.28 108V88.16H135.32V108ZM132.8 85.84Q131.44 85.84 130.5 84.96Q129.56 84.08 129.56 82.64Q129.56 81.2 130.5 80.32Q131.44 79.44 132.8 79.44Q134.2 79.44 135.12 80.32Q136.04 81.2 136.04 82.64Q136.04 84.08 135.12 84.96Q134.2 85.84 132.8 85.84ZM148.72 108.56Q145.76 108.56 143.5 107.3Q141.24 106.04 139.98 103.74Q138.72 101.44 138.72 98.32V97.84Q138.72 94.72 139.96 92.42Q141.2 90.12 143.44 88.86Q145.68 87.6 148.64 87.6Q151.56 87.6 153.72 88.9Q155.88 90.2 157.08 92.5Q158.28 94.8 158.28 97.84V99.56H143.84Q143.92 101.6 145.36 102.88Q146.8 104.16 148.88 104.16Q151 104.16 152 103.24Q153 102.32 153.52 101.2L157.64 103.36Q157.08 104.4 156.02 105.62Q154.96 106.84 153.2 107.7Q151.44 108.56 148.72 108.56ZM143.88 95.8H153.16Q153 94.08 151.78 93.04Q150.56 92 148.6 92Q146.56 92 145.36 93.04Q144.16 94.08 143.88 95.8ZM170.44 108V80H175.48V90.6H176.2Q176.52 89.96 177.2 89.32Q177.88 88.68 179.02 88.26Q180.16 87.84 181.92 87.84Q184.24 87.84 185.98 88.9Q187.72 89.96 188.68 91.82Q189.64 93.68 189.64 96.16V108H184.6V96.56Q184.6 94.32 183.5 93.2Q182.4 92.08 180.36 92.08Q178.04 92.08 176.76 93.62Q175.48 95.16 175.48 97.92V108ZM203.28 108.56Q200.32 108.56 197.96 107.36Q195.6 106.16 194.24 103.88Q192.88 101.6 192.88 98.4V97.76Q192.88 94.56 194.24 92.28Q195.6 90 197.96 88.8Q200.32 87.6 203.28 87.6Q206.24 87.6 208.6 88.8Q210.96 90 212.32 92.28Q213.68 94.56 213.68 97.76V98.4Q213.68 101.6 212.32 103.88Q210.96 106.16 208.6 107.36Q206.24 108.56 203.28 108.56ZM203.28 104.08Q205.6 104.08 207.12 102.58Q208.64 101.08 208.64 98.28V97.88Q208.64 95.08 207.14 93.58Q205.64 92.08 203.28 92.08Q200.96 92.08 199.44 93.58Q197.92 95.08 197.92 97.88V98.28Q197.92 101.08 199.44 102.58Q200.96 104.08 203.28 104.08ZM217.08 108V88.16H222.04V90.76H222.76Q223.24 89.72 224.56 88.78Q225.88 87.84 228.56 87.84Q230.88 87.84 232.62 88.9Q234.36 89.96 235.32 91.82Q236.28 93.68 236.28 96.16V108H231.24V96.56Q231.24 94.32 230.14 93.2Q229.04 92.08 227 92.08Q224.68 92.08 223.4 93.62Q222.12 95.16 222.12 97.92V108ZM249.52 108.56Q246.56 108.56 244.3 107.3Q242.04 106.04 240.78 103.74Q239.52 101.44 239.52 98.32V97.84Q239.52 94.72 240.76 92.42Q242 90.12 244.24 88.86Q246.48 87.6 249.44 87.6Q252.36 87.6 254.52 88.9Q256.68 90.2 257.88 92.5Q259.08 94.8 259.08 97.84V99.56H244.64Q244.72 101.6 246.16 102.88Q247.6 104.16 249.68 104.16Q251.8 104.16 252.8 103.24Q253.8 102.32 254.32 101.2L258.44 103.36Q257.88 104.4 256.82 105.62Q255.76 106.84 254 107.7Q252.24 108.56 249.52 108.56ZM244.68 95.8H253.96Q253.8 94.08 252.58 93.04Q251.36 92 249.4 92Q247.36 92 246.16 93.04Q244.96 94.08 244.68 95.8ZM264.48 116V111.6H275.28Q276.4 111.6 276.4 110.4V105.4H275.68Q275.36 106.08 274.68 106.76Q274 107.44 272.84 107.88Q271.68 108.32 269.88 108.32Q267.56 108.32 265.82 107.26Q264.08 106.2 263.12 104.32Q262.16 102.44 262.16 100V88.16H267.2V99.6Q267.2 101.84 268.3 102.96Q269.4 104.08 271.44 104.08Q273.76 104.08 275.04 102.54Q276.32 101 276.32 98.24V88.16H281.36V111.52Q281.36 113.56 280.16 114.78Q278.96 116 276.96 116ZM285.72 116V88.16H290.68V90.56H291.4Q292.08 89.4 293.52 88.5Q294.96 87.6 297.64 87.6Q300.04 87.6 302.08 88.78Q304.12 89.96 305.36 92.24Q306.6 94.52 306.6 97.76V98.4Q306.6 101.64 305.36 103.92Q304.12 106.2 302.08 107.38Q300.04 108.56 297.64 108.56Q295.84 108.56 294.62 108.14Q293.4 107.72 292.66 107.06Q291.92 106.4 291.48 105.72H290.76V116ZM296.12 104.16Q298.48 104.16 300.02 102.66Q301.56 101.16 301.56 98.28V97.88Q301.56 95 300 93.5Q298.44 92 296.12 92Q293.8 92 292.24 93.5Q290.68 95 290.68 97.88V98.28Q290.68 101.16 292.24 102.66Q293.8 104.16 296.12 104.16ZM319.44 108.56Q316.48 108.56 314.12 107.36Q311.76 106.16 310.4 103.88Q309.04 101.6 309.04 98.4V97.76Q309.04 94.56 310.4 92.28Q311.76 90 314.12 88.8Q316.48 87.6 319.44 87.6Q322.4 87.6 324.76 88.8Q327.12 90 328.48 92.28Q329.84 94.56 329.84 97.76V98.4Q329.84 101.6 328.48 103.88Q327.12 106.16 324.76 107.36Q322.4 108.56 319.44 108.56ZM319.44 104.08Q321.76 104.08 323.28 102.58Q324.8 101.08 324.8 98.28V97.88Q324.8 95.08 323.3 93.58Q321.8 92.08 319.44 92.08Q317.12 92.08 315.6 93.58Q314.08 95.08 314.08 97.88V98.28Q314.08 101.08 315.6 102.58Q317.12 104.08 319.44 104.08ZM340.84 108Q338.88 108 337.66 106.78Q336.44 105.56 336.44 103.52V92.32H331.48V88.16H336.44V82H341.48V88.16H346.92V92.32H341.48V102.64Q341.48 103.84 342.6 103.84H346.44V108Z" fill="#f4f8ff"/>
+<text x="36" y="146" fill="#cad8f0" class="sans" font-size="24" font-weight="400" letter-spacing="-0.28" text-anchor="start">Did a failed login lead to a shell?</text>
+<text x="36" y="198" fill="#b8a5ff" class="sans" font-size="20" font-weight="650" letter-spacing="0" text-anchor="start">Read case note</text>
+<path d="M0 0H17M10-7L17 0L10 7" transform="translate(205 191)" fill="none" stroke="#b8a5ff" stroke-linejoin="round" stroke-width="2.3" stroke-linecap="round"/>
+<path d="M496 31L496 201" fill="none" stroke="#293b59" stroke-width="1.5" />
+<g transform="translate(533 27)">
+<text x="0" y="24" fill="#cad8f0" class="sans" font-size="21" font-weight="600" letter-spacing="0" text-anchor="start">Sample sessions</text>
+<text x="450" y="24" fill="#b3c6df" class="mono" font-size="18" font-weight="400" letter-spacing="0" text-anchor="end">0–9 sec</text>
+<text x="0" y="94" fill="#f4f8ff" class="mono" font-size="21" font-weight="700" letter-spacing="0" text-anchor="start">A</text>
+<path d="M36 88L430 88" fill="none" stroke="#293b59" stroke-width="2" />
+<path d="M36 88L330 88" fill="none" stroke="#ffad88" stroke-width="2.4" opacity=".6"/>
+<path d="M36 88H330" opacity="0" fill="none" stroke="#ffad88" stroke-width="4.5" stroke-dasharray="20 460" stroke-linecap="round" class="run" style="animation-duration:8s;animation-delay:0.0s"/>
+<circle cx="36" cy="88" r="4.3" fill="#b3c6df"/>
+<text x="0" y="161" fill="#f4f8ff" class="mono" font-size="21" font-weight="700" letter-spacing="0" text-anchor="start">B</text>
+<path d="M36 155L430 155" fill="none" stroke="#293b59" stroke-width="2" />
+<path d="M204 155L414 155" fill="none" stroke="#5df1db" stroke-width="2.4" opacity=".6"/>
+<path d="M204 155H414" opacity="0" fill="none" stroke="#5df1db" stroke-width="4.5" stroke-dasharray="20 460" stroke-linecap="round" class="run" style="animation-duration:8s;animation-delay:2.0s"/>
+<circle cx="204" cy="155" r="4.3" fill="#b3c6df"/>
+<text x="162" y="70" fill="#ffad88" class="sans" font-size="20" font-weight="600" letter-spacing="0" text-anchor="middle">Failed</text>
+<g transform="translate(162 88)"><circle class="pulse" r="10" fill="none" stroke="#ffad88" stroke-width="2" opacity=".45" style="animation-delay:1.65s"/>
+<circle cx="0" cy="0" r="6.5" fill="#ffad88"/>
 </g>
-</svg>
+<text x="330" y="70" fill="#b3c6df" class="sans" font-size="20" font-weight="600" letter-spacing="0" text-anchor="middle">Closed</text>
+<g transform="translate(330 88)"><circle class="pulse" r="10" fill="none" stroke="#b3c6df" stroke-width="2" opacity=".45" style="animation-delay:3.65s"/>
+<circle cx="0" cy="0" r="6.5" fill="#b3c6df"/>
+</g>
+<text x="288" y="137" fill="#b8a5ff" class="sans" font-size="20" font-weight="600" letter-spacing="0" text-anchor="middle">Login</text>
+<g transform="translate(288 155)"><circle class="pulse" r="10" fill="none" stroke="#b8a5ff" stroke-width="2" opacity=".45" style="animation-delay:3.15s"/>
+<circle cx="0" cy="0" r="6.5" fill="#b8a5ff"/>
+</g>
+<text x="414" y="137" fill="#5df1db" class="sans" font-size="20" font-weight="600" letter-spacing="0" text-anchor="middle">Shell</text>
+<g transform="translate(414 155)"><circle class="pulse" r="10" fill="none" stroke="#5df1db" stroke-width="2" opacity=".45" style="animation-delay:4.65s"/>
+<circle cx="0" cy="0" r="6.5" fill="#5df1db"/>
+</g>
+</g></svg>

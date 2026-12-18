@@ -1,62 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="302" viewBox="0 0 420 302" role="img" aria-labelledby="heading desc">
-  <title id="heading">Defence Cyber Shield | PHISHING TRIAGE</title>
-  <desc id="desc">Why did one email score 66/100? Open the case note.</desc>
-  <defs>
-    <linearGradient id="night" x2="1" y2="0.25"><stop stop-color="#08162b"/><stop offset="1" stop-color="#0c1b32"/></linearGradient>
-    <radialGradient id="haze" cx="98%" cy="18%" r="65%"><stop stop-color="#0e303c"/><stop offset="1" stop-color="#0e303c" stop-opacity="0"/></radialGradient>
-    <pattern id="fog" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#55ead5" opacity=".135"/></pattern>
-    <style>
-      text {font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;}
-      .tag {font-family: 'SFMono-Regular',Consolas,'Liberation Mono',monospace;}
-      @media (prefers-reduced-motion: no-preference) {
-        .trace {stroke-dasharray: 6 6; animation: trace 4s linear infinite}
-        @keyframes trace { to { stroke-dashoffset: -48; } }
-        .score {transform-box:fill-box;transform-origin:left;animation: fillbar 1.2s cubic-bezier(.22,.61,.36,1) both}
-        @keyframes fillbar {from { transform:scaleX(0) } to {transform:scaleX(1)}}
-      }
-    </style>
-  </defs>
-  <rect width="420" height="302" rx="17" fill="url(#night)"/>
-  <rect width="420" height="302" rx="17" fill="url(#haze)"/>
-  <rect x="266" width="154" height="110" rx="17" fill="url(#fog)"/>
-  <rect x=".7" y=".7" width="418.6" height="300.6" rx="16.5" fill="none" stroke="#263b55" stroke-width="1.4"/>
-<path d="M2 5H22V19H2ZM2 6L12 13L22 6" transform="translate(23 21) scale(.92)" stroke="#55ead5" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="56" y="37" class="tag" font-size="14" font-weight="700" fill="#55ead5" text-anchor="start" letter-spacing="1.7">PHISHING TRIAGE</text>
-  <text x="22" y="77" class="body" font-size="29" font-weight="700" fill="#f5f9ff" text-anchor="start" letter-spacing="-0.85">Defence Cyber Shield</text>
-  <text x="23" y="106" class="body" font-size="18" font-weight="400" fill="#c1d2e6" text-anchor="start" letter-spacing="0">Why did one email score 66/100?</text>
-  <text x="23" y="276" class="body" font-size="16" font-weight="600" fill="#55ead5" text-anchor="start" letter-spacing="0">Read case note</text>
-<path d="M0 0h15m-6 -6l6 6l-6 6" transform="translate(151 270)" stroke="#55ead5" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M23 125 L395 125" stroke="#2c405c" stroke-width="1" fill="none" />
-<g transform="translate(23 139) scale(.908)">
-  <text x="0" y="28" class="body" font-size="20" font-weight="600" fill="#dbe6fa" text-anchor="start" letter-spacing="0">Test message</text>
-  <text x="409" y="30" class="body" font-size="31" font-weight="700" fill="#fbfdff" text-anchor="end" letter-spacing="-0.8">66 / 100</text>
-  <rect x="0" y="51" width="408" height="16" fill="#263b55" rx="4" />
-<g class="score">
-  <rect x="0" y="51" width="102" height="16" fill="#55ead5" rx="4" />
-  <rect x="106" y="51" width="164" height="16" fill="#a398fc" rx="4" />
+<svg xmlns="http://www.w3.org/2000/svg" width="476" height="394" viewBox="0 0 476 394" role="img" aria-labelledby="title desc">
+<title id="title">Defence Cyber Shield · PHISHING TRIAGE</title><desc id="desc">Why did one email score 66/100? Test email score. Urgency 25, suspension 21, password 20. Read the case note.</desc>
+<defs>
+<style>
+@media (prefers-color-scheme:light) {
+[fill="#0a152b"] {fill:#f6f9ff}
+[fill="#f4f8ff"] {fill:#0b1c38}
+[fill="#cad8f0"] {fill:#2f4461}
+[fill="#b3c6df"] {fill:#486180}
+[stroke="#293b59"] {stroke:#cfdbeb}
+[fill="#5df1db"] {fill:#02776d}
+[stroke="#5df1db"] {stroke:#02776d}
+[fill="#b8a5ff"] {fill:#6443c7}
+[stroke="#b8a5ff"] {stroke:#6443c7}
+[fill="#5bb8ff"] {fill:#1277cf}
+[stroke="#5bb8ff"] {stroke:#1277cf}
+}
+text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.mono {font-family:Consolas,"Liberation Mono",monospace}
+@media (prefers-reduced-motion:no-preference) {
+ .ring {animation:reveal 8s cubic-bezier(.4,0,.26,1) infinite}
+ .tick {animation:beat 8s ease-in-out infinite}
+ .run {animation:advance 8s linear infinite}
+ .pulse {animation:ripple 8s ease-out infinite}
+}
+@keyframes reveal {0%,100% {stroke-dashoffset:0} 8% {stroke-dashoffset:var(--length)} 27%,95% {stroke-dashoffset:0}}
+@keyframes beat {0%,5%,27%,100% {opacity:.74} 16% {opacity:1;transform:translateX(4px)}}
+@keyframes advance {0% {stroke-dashoffset:20;opacity:.1} 3% {opacity:1} 59% {stroke-dashoffset:-376;opacity:1} 60%,100% {stroke-dashoffset:-376;opacity:0}}
+@keyframes ripple {0%,4% {opacity:.7;transform:scale(.7)} 19%,100% {opacity:0;transform:scale(1.7)}}
+</style>
+<pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#b3c6df" opacity=".13"/></pattern>
+</defs>
+<rect x=".9" y=".9" width="474.2" height="392.2" rx="20" fill="#0a152b" stroke="#293b59" stroke-width="1.8"/>
+<rect x="332" y="5" width="138" height="87" rx="20" fill="url(#dots)"/>
+<path d="M2 6Q2 4 4 4H21Q23 4 23 6V19Q23 21 21 21H4Q2 21 2 19ZM3 6L12.5 13L22 6" transform="translate(25 25)" fill="none" stroke="#5df1db" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="61" y="43" fill="#5df1db" class="mono" font-size="17" font-weight="700" letter-spacing="1.9" text-anchor="start">PHISHING TRIAGE</text>
+<path d="M25.66 94V89.82H28.97V72.98H25.66V68.8H36.02Q41.1 68.8 43.75 71.37Q46.39 73.95 46.39 79.02V83.78Q46.39 88.85 43.75 91.43Q41.1 94 36.02 94ZM33.72 89.68H36.1Q38.98 89.68 40.31 88.17Q41.64 86.66 41.64 83.92V78.88Q41.64 76.11 40.31 74.61Q38.98 73.12 36.1 73.12H33.72ZM57.39 94.5Q54.73 94.5 52.69 93.37Q50.66 92.24 49.53 90.17Q48.39 88.1 48.39 85.29V84.86Q48.39 82.05 49.51 79.98Q50.62 77.91 52.64 76.77Q54.66 75.64 57.32 75.64Q59.95 75.64 61.89 76.81Q63.84 77.98 64.92 80.05Q66 82.12 66 84.86V86.4H53Q53.07 88.24 54.37 89.39Q55.66 90.54 57.54 90.54Q59.44 90.54 60.34 89.72Q61.24 88.89 61.71 87.88L65.42 89.82Q64.92 90.76 63.96 91.86Q63.01 92.96 61.42 93.73Q59.84 94.5 57.39 94.5ZM53.04 83.02H61.39Q61.24 81.47 60.15 80.54Q59.05 79.6 57.28 79.6Q55.45 79.6 54.37 80.54Q53.29 81.47 53.04 83.02ZM71.74 94V79.89H67.2V76.14H71.74V72.83Q71.74 71 72.84 69.9Q73.94 68.8 75.7 68.8H80.38V72.54H77.28Q76.28 72.54 76.28 73.62V76.14H80.96V79.89H76.28V94ZM91.38 94.5Q88.72 94.5 86.68 93.37Q84.65 92.24 83.51 90.17Q82.38 88.1 82.38 85.29V84.86Q82.38 82.05 83.5 79.98Q84.61 77.91 86.63 76.77Q88.64 75.64 91.31 75.64Q93.94 75.64 95.88 76.81Q97.82 77.98 98.9 80.05Q99.98 82.12 99.98 84.86V86.4H86.99Q87.06 88.24 88.36 89.39Q89.65 90.54 91.52 90.54Q93.43 90.54 94.33 89.72Q95.23 88.89 95.7 87.88L99.41 89.82Q98.9 90.76 97.95 91.86Q97 92.96 95.41 93.73Q93.83 94.5 91.38 94.5ZM87.02 83.02H95.38Q95.23 81.47 94.13 80.54Q93.04 79.6 91.27 79.6Q89.44 79.6 88.36 80.54Q87.28 81.47 87.02 83.02ZM102.78 94V76.14H107.24V78.48H107.89Q108.32 77.55 109.51 76.7Q110.7 75.86 113.11 75.86Q115.2 75.86 116.76 76.81Q118.33 77.76 119.19 79.44Q120.06 81.11 120.06 83.34V94H115.52V83.7Q115.52 81.69 114.53 80.68Q113.54 79.67 111.7 79.67Q109.62 79.67 108.46 81.06Q107.31 82.44 107.31 84.93V94ZM132.1 94.5Q129.51 94.5 127.4 93.42Q125.3 92.34 124.07 90.29Q122.85 88.24 122.85 85.32V84.82Q122.85 81.9 124.07 79.85Q125.3 77.8 127.4 76.72Q129.51 75.64 132.1 75.64Q134.66 75.64 136.49 76.54Q138.33 77.44 139.46 79.01Q140.6 80.57 140.96 82.55L136.56 83.49Q136.42 82.41 135.92 81.54Q135.41 80.68 134.49 80.18Q133.58 79.67 132.21 79.67Q130.84 79.67 129.74 80.27Q128.64 80.86 128.01 82.03Q127.38 83.2 127.38 84.89V85.25Q127.38 86.94 128.01 88.11Q128.64 89.28 129.74 89.88Q130.84 90.47 132.21 90.47Q134.26 90.47 135.32 89.41Q136.38 88.35 136.67 86.62L141.06 87.66Q140.6 89.57 139.46 91.14Q138.33 92.7 136.49 93.6Q134.66 94.5 132.1 94.5ZM151.7 94.5Q149.04 94.5 147.01 93.37Q144.97 92.24 143.84 90.17Q142.7 88.1 142.7 85.29V84.86Q142.7 82.05 143.82 79.98Q144.94 77.91 146.95 76.77Q148.97 75.64 151.63 75.64Q154.26 75.64 156.2 76.81Q158.15 77.98 159.23 80.05Q160.31 82.12 160.31 84.86V86.4H147.31Q147.38 88.24 148.68 89.39Q149.98 90.54 151.85 90.54Q153.76 90.54 154.66 89.72Q155.56 88.89 156.02 87.88L159.73 89.82Q159.23 90.76 158.27 91.86Q157.32 92.96 155.74 93.73Q154.15 94.5 151.7 94.5ZM147.35 83.02H155.7Q155.56 81.47 154.46 80.54Q153.36 79.6 151.6 79.6Q149.76 79.6 148.68 80.54Q147.6 81.47 147.35 83.02ZM180.44 94.5Q175.76 94.5 173.02 91.89Q170.28 89.28 170.28 84.42V78.38Q170.28 73.52 173.02 70.91Q175.76 68.3 180.44 68.3Q185.08 68.3 187.62 70.83Q190.16 73.37 190.16 77.8V78.02H185.48V77.66Q185.48 75.42 184.23 73.98Q182.99 72.54 180.44 72.54Q177.92 72.54 176.48 74.09Q175.04 75.64 175.04 78.3V84.5Q175.04 87.12 176.48 88.69Q177.92 90.26 180.44 90.26Q182.99 90.26 184.23 88.8Q185.48 87.34 185.48 85.14V84.5H190.16V85Q190.16 89.43 187.62 91.97Q185.08 94.5 180.44 94.5ZM194.89 101.2V97.24H204.61Q205.62 97.24 205.62 96.16V91.66H204.97Q204.68 92.27 204.07 92.88Q203.46 93.5 202.42 93.89Q201.37 94.29 199.75 94.29Q197.66 94.29 196.1 93.33Q194.53 92.38 193.67 90.69Q192.8 89 192.8 86.8V76.14H197.34V86.44Q197.34 88.46 198.33 89.46Q199.32 90.47 201.16 90.47Q203.24 90.47 204.4 89.09Q205.55 87.7 205.55 85.22V76.14H210.08V97.17Q210.08 99 209 100.1Q207.92 101.2 206.12 101.2ZM224.61 94.5Q222.2 94.5 220.9 93.68Q219.61 92.85 219 91.84H218.35V94H213.88V68.8H218.42V78.2H219.07Q219.46 77.55 220.13 76.97Q220.8 76.4 221.89 76.02Q222.99 75.64 224.61 75.64Q226.77 75.64 228.61 76.7Q230.44 77.76 231.56 79.82Q232.68 81.87 232.68 84.78V85.36Q232.68 88.28 231.56 90.33Q230.44 92.38 228.61 93.44Q226.77 94.5 224.61 94.5ZM223.24 90.54Q225.33 90.54 226.74 89.19Q228.14 87.84 228.14 85.25V84.89Q228.14 82.3 226.75 80.95Q225.37 79.6 223.24 79.6Q221.16 79.6 219.75 80.95Q218.35 82.3 218.35 84.89V85.25Q218.35 87.84 219.75 89.19Q221.16 90.54 223.24 90.54ZM243.75 94.5Q241.08 94.5 239.05 93.37Q237.02 92.24 235.88 90.17Q234.75 88.1 234.75 85.29V84.86Q234.75 82.05 235.86 79.98Q236.98 77.91 239 76.77Q241.01 75.64 243.68 75.64Q246.3 75.64 248.25 76.81Q250.19 77.98 251.27 80.05Q252.35 82.12 252.35 84.86V86.4H239.36Q239.43 88.24 240.72 89.39Q242.02 90.54 243.89 90.54Q245.8 90.54 246.7 89.72Q247.6 88.89 248.07 87.88L251.78 89.82Q251.27 90.76 250.32 91.86Q249.36 92.96 247.78 93.73Q246.2 94.5 243.75 94.5ZM239.39 83.02H247.74Q247.6 81.47 246.5 80.54Q245.4 79.6 243.64 79.6Q241.8 79.6 240.72 80.54Q239.64 81.47 239.39 83.02ZM255.14 94V76.14H259.61V78.16H260.26Q260.65 77.08 261.57 76.58Q262.49 76.07 263.71 76.07H265.87V80.1H263.64Q261.91 80.1 260.8 81.02Q259.68 81.94 259.68 83.85V94ZM284.67 94.5Q281.75 94.5 279.52 93.46Q277.29 92.42 276.03 90.47Q274.77 88.53 274.77 85.79V84.78H279.45V85.79Q279.45 88.06 280.85 89.19Q282.26 90.33 284.67 90.33Q287.12 90.33 288.32 89.36Q289.53 88.38 289.53 86.87Q289.53 85.83 288.93 85.18Q288.34 84.53 287.21 84.12Q286.07 83.7 284.45 83.34L283.62 83.16Q281.03 82.59 279.18 81.71Q277.32 80.82 276.33 79.38Q275.34 77.94 275.34 75.64Q275.34 73.34 276.44 71.7Q277.54 70.06 279.54 69.18Q281.54 68.3 284.24 68.3Q286.94 68.3 289.04 69.21Q291.15 70.13 292.35 71.95Q293.56 73.77 293.56 76.5V77.58H288.88V76.5Q288.88 75.06 288.32 74.18Q287.76 73.3 286.72 72.89Q285.68 72.47 284.24 72.47Q282.08 72.47 281.05 73.28Q280.02 74.09 280.02 75.5Q280.02 76.43 280.51 77.08Q281 77.73 281.97 78.16Q282.94 78.59 284.45 78.92L285.28 79.1Q287.98 79.67 289.98 80.57Q291.98 81.47 293.09 82.95Q294.21 84.42 294.21 86.73Q294.21 89.03 293.04 90.78Q291.87 92.52 289.73 93.51Q287.58 94.5 284.67 94.5ZM296.64 94V68.8H301.18V78.34H301.82Q302.11 77.76 302.72 77.19Q303.34 76.61 304.36 76.23Q305.39 75.86 306.97 75.86Q309.06 75.86 310.63 76.81Q312.19 77.76 313.06 79.44Q313.92 81.11 313.92 83.34V94H309.38V83.7Q309.38 81.69 308.39 80.68Q307.4 79.67 305.57 79.67Q303.48 79.67 302.33 81.06Q301.18 82.44 301.18 84.93V94ZM317.58 94V76.14H322.11V94ZM319.84 74.06Q318.62 74.06 317.77 73.26Q316.93 72.47 316.93 71.18Q316.93 69.88 317.77 69.09Q318.62 68.3 319.84 68.3Q321.1 68.3 321.93 69.09Q322.76 69.88 322.76 71.18Q322.76 72.47 321.93 73.26Q321.1 74.06 319.84 74.06ZM334.05 94.5Q331.38 94.5 329.35 93.37Q327.32 92.24 326.18 90.17Q325.05 88.1 325.05 85.29V84.86Q325.05 82.05 326.16 79.98Q327.28 77.91 329.3 76.77Q331.31 75.64 333.98 75.64Q336.6 75.64 338.55 76.81Q340.49 77.98 341.57 80.05Q342.65 82.12 342.65 84.86V86.4H329.66Q329.73 88.24 331.02 89.39Q332.32 90.54 334.19 90.54Q336.1 90.54 337 89.72Q337.9 88.89 338.37 87.88L342.08 89.82Q341.57 90.76 340.62 91.86Q339.66 92.96 338.08 93.73Q336.5 94.5 334.05 94.5ZM329.69 83.02H338.04Q337.9 81.47 336.8 80.54Q335.7 79.6 333.94 79.6Q332.1 79.6 331.02 80.54Q329.94 81.47 329.69 83.02ZM345.44 94V68.8H349.98V94ZM360.98 94.5Q358.86 94.5 357 93.44Q355.15 92.38 354.03 90.33Q352.92 88.28 352.92 85.36V84.78Q352.92 81.87 354.03 79.82Q355.15 77.76 356.98 76.7Q358.82 75.64 360.98 75.64Q362.6 75.64 363.7 76.02Q364.8 76.4 365.48 76.97Q366.16 77.55 366.52 78.2H367.17V68.8H371.71V94H367.24V91.84H366.6Q365.98 92.85 364.71 93.68Q363.43 94.5 360.98 94.5ZM362.35 90.54Q364.44 90.54 365.84 89.19Q367.24 87.84 367.24 85.25V84.89Q367.24 82.3 365.86 80.95Q364.47 79.6 362.35 79.6Q360.26 79.6 358.86 80.95Q357.45 82.3 357.45 84.89V85.25Q357.45 87.84 358.86 89.19Q360.26 90.54 362.35 90.54Z" fill="#f4f8ff"/>
+<text x="25" y="130" fill="#cad8f0" class="sans" font-size="23" font-weight="400" letter-spacing="-0.28" text-anchor="start">Why did one email score 66/100?</text>
+<text x="25" y="363" fill="#5df1db" class="sans" font-size="20" font-weight="650" letter-spacing="0" text-anchor="start">Read case note</text>
+<path d="M0 0H17M10-7L17 0L10 7" transform="translate(194 356)" fill="none" stroke="#5df1db" stroke-linejoin="round" stroke-width="2.3" stroke-linecap="round"/>
+<path d="M25 154L451 154" fill="none" stroke="#293b59" stroke-width="1.5" />
+<g transform="translate(27 165) scale(.94)">
+<g transform="translate(89 89)">
+<circle r="72" stroke="#293b59" stroke-width="15" fill="none"/>
+<g transform="rotate(-90.0)"><circle r="72" fill="none" stroke="#5df1db" stroke-width="15" stroke-dasharray="110.835 341.554" class="ring" style="--length:110.835px;animation-delay:0.0s"/></g>
+<g transform="rotate(0.0)"><circle r="72" fill="none" stroke="#5bb8ff" stroke-width="15" stroke-dasharray="92.740 359.650" class="ring" style="--length:92.740px;animation-delay:0.33s"/></g>
+<g transform="rotate(75.6)"><circle r="72" fill="none" stroke="#b8a5ff" stroke-width="15" stroke-dasharray="88.216 364.173" class="ring" style="--length:88.216px;animation-delay:0.66s"/></g>
+<text x="0" y="7" fill="#f4f8ff" class="sans" font-size="53" font-weight="700" letter-spacing="-2" text-anchor="middle">66</text>
+<text x="0" y="34" fill="#b3c6df" class="sans" font-size="19" font-weight="500" letter-spacing="0" text-anchor="middle">of 100</text>
 </g>
-  <path d="M20.4 51 L20.4 67" stroke="#0b182c" stroke-width="2" fill="none" />
-  <path d="M40.8 51 L40.8 67" stroke="#0b182c" stroke-width="2" fill="none" />
-  <path d="M61.199999999999996 51 L61.199999999999996 67" stroke="#0b182c" stroke-width="2" fill="none" />
-  <path d="M81.6 51 L81.6 67" stroke="#0b182c" stroke-width="2" fill="none" />
-  <path d="M102.0 51 L102.0 67" stroke="#0b182c" stroke-width="2" fill="none" />
-  <path d="M122.39999999999999 51 L122.39999999999999 67" stroke="#0b182c" stroke-width="2" fill="none" />
-  <path d="M142.79999999999998 51 L142.79999999999998 67" stroke="#0b182c" stroke-width="2" fill="none" />
-  <path d="M163.2 51 L163.2 67" stroke="#0b182c" stroke-width="2" fill="none" />
-  <path d="M183.6 51 L183.6 67" stroke="#0b182c" stroke-width="2" fill="none" />
-  <path d="M204.0 51 L204.0 67" stroke="#0b182c" stroke-width="2" fill="none" />
-  <path d="M224.39999999999998 51 L224.39999999999998 67" stroke="#0b182c" stroke-width="2" fill="none" />
-  <path d="M244.79999999999998 51 L244.79999999999998 67" stroke="#0b182c" stroke-width="2" fill="none" />
-  <path d="M265.2 51 L265.2 67" stroke="#0b182c" stroke-width="2" fill="none" />
-  <path d="M285.59999999999997 51 L285.59999999999997 67" stroke="#0b182c" stroke-width="2" fill="none" />
-  <path d="M306.0 51 L306.0 67" stroke="#0b182c" stroke-width="2" fill="none" />
-  <path d="M326.4 51 L326.4 67" stroke="#0b182c" stroke-width="2" fill="none" />
-  <path d="M346.79999999999995 51 L346.79999999999995 67" stroke="#0b182c" stroke-width="2" fill="none" />
-  <path d="M367.2 51 L367.2 67" stroke="#0b182c" stroke-width="2" fill="none" />
-  <path d="M387.59999999999997 51 L387.59999999999997 67" stroke="#0b182c" stroke-width="2" fill="none" />
-  <rect x="0" y="91" width="12" height="12" fill="#55ead5" rx="3" />
-  <text x="20" y="104" class="body" font-size="18" font-weight="500" fill="#d4e1f3" text-anchor="start" letter-spacing="0">Urgency +25</text>
-  <rect x="180" y="91" width="12" height="12" fill="#a398fc" rx="3" />
-  <text x="200" y="104" class="body" font-size="18" font-weight="500" fill="#d4e1f3" text-anchor="start" letter-spacing="0">Credential terms +41</text>
+<g class="tick" style="animation-delay:0.0s">
+<circle cx="208" cy="39" r="6.5" fill="#5df1db"/>
+<text x="227" y="47" fill="#cad8f0" class="sans" font-size="22" font-weight="500" letter-spacing="0" text-anchor="start">Urgency</text>
+<text x="442" y="47" fill="#5df1db" class="mono" font-size="22" font-weight="700" letter-spacing="0" text-anchor="end">+25</text>
 </g>
-</svg>
+<g class="tick" style="animation-delay:0.28s">
+<circle cx="208" cy="89" r="6.5" fill="#5bb8ff"/>
+<text x="227" y="97" fill="#cad8f0" class="sans" font-size="22" font-weight="500" letter-spacing="0" text-anchor="start">Suspension</text>
+<text x="442" y="97" fill="#5bb8ff" class="mono" font-size="22" font-weight="700" letter-spacing="0" text-anchor="end">+21</text>
+</g>
+<g class="tick" style="animation-delay:0.56s">
+<circle cx="208" cy="139" r="6.5" fill="#b8a5ff"/>
+<text x="227" y="147" fill="#cad8f0" class="sans" font-size="22" font-weight="500" letter-spacing="0" text-anchor="start">Password</text>
+<text x="442" y="147" fill="#b8a5ff" class="mono" font-size="22" font-weight="700" letter-spacing="0" text-anchor="end">+20</text>
+</g>
+</g></svg>

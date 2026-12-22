@@ -25,7 +25,7 @@
 
 <p align="center"><em>I start every investigation by looking for the evidence behind the alert.</em></p>
 
-<h2 align="center">🌸 About Me</h2>
+<h2 align="center">About Me</h2>
 
 <table align="center" width="100%">
   <tr>
@@ -172,7 +172,7 @@
   </picture>
 </p>
 
-<h2 align="center">💌 Let's Connect</h2>
+<h2 align="center">Let's Connect</h2>
 
 <p align="center">Have an idea for improving my phishing detector?<br>I'd love to hear which test case you would add next.</p>
 
